@@ -1,9 +1,7 @@
 # Keito
 
-A whimsical block theme for crafters' blogs, starting with crochet. Keito (毛糸) is Japanese for "yarn."
+I’m building Keito for people who share crochet patterns and photos of what they’ve made. It’s an experimental WordPress block theme. Keito (毛糸) means “yarn” in Japanese.
 
-- **Design:** the spec, preview, and style guides live in `~/Projects/themes/keito/design/` (spec: `design-system.md`). Build from the spec, not from the preview's CSS.
-- **Review link:** https://keito.view.fast/ (private to derek-team)
-- **Project notes:** `~/Workshop/products/keito.md`
+## License
 
-Core blocks only: no custom post types, custom blocks, or shortcodes. Every value comes from a theme.json preset.
+Keito is licensed under the [GNU General Public License, version 2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
