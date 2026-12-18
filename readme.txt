@@ -1,5 +1,5 @@
 === Keito ===
-Contributors: derekhanson
+Contributors: dhansondesigns
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.0
